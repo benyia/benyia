@@ -9,7 +9,7 @@
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=benyia&label=Profile%20views&color=6366f1&style=flat-square"/>
 </a>
 <a href="https://github.com/benyia?tab=repositories">
-  <img alt="Repos" src="https://img.shields.io/badge/repositories-17-6366f1?style=flat-square&logo=github&logoColor=white"/>
+  <img alt="Repos" src="https://img.shields.io/badge/repositories-18-6366f1?style=flat-square&logo=github&logoColor=white"/>
 </a>
 <a href="mailto:syj_work1223@163.com">
   <img alt="Email" src="https://img.shields.io/badge/email-contact-ec4899?style=flat-square&logo=gmail&logoColor=white"/>
@@ -100,7 +100,7 @@
 <div align="center">
 
 <a href="https://github.com/benyia"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-benyia-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://benyia.github.io"><img alt="Blog" src="https://img.shields.io/badge/Blog-个人博客-6366f1?style=for-the-badge&logo=blogger&logoColor=white"/></a>
+<a href="https://benyia.github.io"><img alt="Blog" src="https://img.shields.io/badge/Blog-Personal-6366f1?style=for-the-badge&logo=blogger&logoColor=white"/></a>
 <a href="mailto:syj_work1223@163.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-me-ec4899?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 </div>
