@@ -57,7 +57,7 @@
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&style=flat-square&logo=windows&logoColor=white)
 
 <br/>
 
@@ -101,7 +101,7 @@
 
 <a href="https://github.com/benyia"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-benyia-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://benyia.github.io"><img alt="Blog" src="https://img.shields.io/badge/Blog-Personal-6366f1?style=for-the-badge&logo=blogger&logoColor=white"/></a>
-<a href="mailto:syj_work1223@163.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-me-ec4899?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="mailto:syj_work1223@163.com"><img alt="Email" src="https://img.shields.io/badge/Email-Mail-ec4899?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 </div>
 
